@@ -2,11 +2,10 @@ package org.example;
 
 public class App {
     public static void main(String[] args) {
-        String name = "World";
-        if (args.length > 0) {
-            name = args[0];
-            System.out.println("Hello " + name + " !");
+        if (args.length == 0) {
+            System.out.println("Hello, World!");
+        } else {
+            System.out.println("Hello, " + String.join(", ", args) + "!");
         }
-        System.out.println("Hello " + name + " !");
     }
 }
